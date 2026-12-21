@@ -1,0 +1,394 @@
+[
+ {
+  "code": "U0001",
+  "applies_to": "Generic",
+  "meaning": "High speed CAN communication bus",
+  "check_first": "Measure CAN high to CAN low with the battery disconnected: about 60 ohms is healthy",
+  "guide": "https://ocsaly.com/u0001-code/"
+ },
+ {
+  "code": "U0073",
+  "applies_to": "Generic",
+  "meaning": "Control module communication bus A off",
+  "check_first": "Check both CAN wires for a short to each other, to ground and to 12 V",
+  "guide": "https://ocsaly.com/u0073-control-module-communication-bus-off/"
+ },
+ {
+  "code": "U0100",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with ECM/PCM A",
+  "check_first": "Try to talk to the engine computer with a scan tool, then test its power, ground and relay",
+  "guide": "https://ocsaly.com/u0100-code/"
+ },
+ {
+  "code": "U0101",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with TCM",
+  "check_first": "Test the power and ground of the transmission module under load",
+  "guide": "https://ocsaly.com/u0101-lost-communication-with-tcm/"
+ },
+ {
+  "code": "U0103",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with gear shift control module",
+  "check_first": "Check the selector module fuse and plug, then the bus at that plug",
+  "guide": "https://ocsaly.com/u0103-code/"
+ },
+ {
+  "code": "U0104",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with cruise control module",
+  "check_first": "Inspect the front radar plug and wiring behind the bumper",
+  "guide": "https://ocsaly.com/u0104-code/"
+ },
+ {
+  "code": "U0121",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with ABS control module",
+  "check_first": "Check the ABS fuses and ground, then its plug for water",
+  "guide": "https://ocsaly.com/u0121-code/"
+ },
+ {
+  "code": "U0126",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with steering angle sensor module",
+  "check_first": "Test power, ground and CAN at the steering column",
+  "guide": "https://ocsaly.com/u0126-code/"
+ },
+ {
+  "code": "U0131",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with power steering control module",
+  "check_first": "Do a voltage drop test on the steering supply while turning the wheel",
+  "guide": "https://ocsaly.com/u0131-code/"
+ },
+ {
+  "code": "U0140",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with body control module",
+  "check_first": "Find which bus the BCM sits on, then test its fuses and grounds",
+  "guide": "https://ocsaly.com/u0140-code/"
+ },
+ {
+  "code": "U0151",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with restraints control module",
+  "check_first": "Follow the airbag safety procedure first, then test fuse, ground and plug",
+  "guide": "https://ocsaly.com/u0151-code/"
+ },
+ {
+  "code": "U0155",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with instrument panel cluster",
+  "check_first": "See if the cluster is dead or only missing from the bus",
+  "guide": "https://ocsaly.com/u0155-code/"
+ },
+ {
+  "code": "U0164",
+  "applies_to": "Generic",
+  "meaning": "Lost communication with HVAC control module",
+  "check_first": "Test power, ground and bus at the climate control plug",
+  "guide": "https://ocsaly.com/u0164-code/"
+ },
+ {
+  "code": "U0401",
+  "applies_to": "Generic",
+  "meaning": "Invalid data received from ECM/PCM A",
+  "check_first": "Read the engine computer first: the real fault is usually stored there",
+  "guide": "https://ocsaly.com/u0401-code/"
+ },
+ {
+  "code": "U0415",
+  "applies_to": "Generic",
+  "meaning": "Invalid data received from ABS control module",
+  "check_first": "Compare the four wheel speeds in live data while driving straight",
+  "guide": "https://ocsaly.com/u0415-code/"
+ },
+ {
+  "code": "U101100",
+  "applies_to": "VW Group",
+  "meaning": "Supply voltage: voltage too low",
+  "check_first": "Test the battery and charging system before any single module",
+  "guide": "https://ocsaly.com/u101100-vw-audi-supply-voltage-too-low/"
+ },
+ {
+  "code": "U101400",
+  "applies_to": "VW Group",
+  "meaning": "Control module incorrectly coded",
+  "check_first": "Compare the coding with the equipment fitted, above all after a part swap",
+  "guide": "https://ocsaly.com/u101400-control-module-incorrectly-coded/"
+ },
+ {
+  "code": "U111100",
+  "applies_to": "VW Group",
+  "meaning": "Function restricted due to missing message",
+  "check_first": "Scan every module and find the one that does not answer",
+  "guide": "https://ocsaly.com/u111100-audi-vw-fault-code/"
+ },
+ {
+  "code": "U111200",
+  "applies_to": "VW Group",
+  "meaning": "Function restricted due to implausible message",
+  "check_first": "Find the module that sends the data and read its own faults",
+  "guide": "https://ocsaly.com/u111200-audi-vw-fault-code/"
+ },
+ {
+  "code": "U111300",
+  "applies_to": "VW Group",
+  "meaning": "Function restriction due to faults in other modules",
+  "check_first": "Repair the faults in the other modules first, then clear and rescan",
+  "guide": "https://ocsaly.com/u111300-audi-vw-fault-code/"
+ },
+ {
+  "code": "U112100",
+  "applies_to": "VW Group",
+  "meaning": "Data bus missing message",
+  "check_first": "Work out which message is missing and which module should send it",
+  "guide": "https://ocsaly.com/u112100-data-bus-missing-message/"
+ },
+ {
+  "code": "U112200",
+  "applies_to": "VW Group",
+  "meaning": "Data bus implausible message",
+  "check_first": "Check the sending module, not the one that stored the code",
+  "guide": "https://ocsaly.com/u112200-audi-vw-fault-code/"
+ },
+ {
+  "code": "U112300",
+  "applies_to": "VW Group",
+  "meaning": "Data bus received error value",
+  "check_first": "Read the faults of the module that sent the error value",
+  "guide": "https://ocsaly.com/u112300-vw-audi-fault-code/"
+ },
+ {
+  "code": "00778",
+  "applies_to": "VW Group",
+  "meaning": "Steering angle sensor G85",
+  "check_first": "Check the zero point and run the basic setting before replacing G85",
+  "guide": "https://ocsaly.com/vw-fault-code-00778/"
+ },
+ {
+  "code": "01299",
+  "applies_to": "VW Group",
+  "meaning": "Diagnostic interface for data bus J533: check fault memory",
+  "check_first": "Open address 19 and read the gateway faults",
+  "guide": "https://ocsaly.com/vw-fault-code-01299/"
+ },
+ {
+  "code": "01314",
+  "applies_to": "VW Group",
+  "meaning": "Engine control module: no communication",
+  "check_first": "See if the fault is present or intermittent, then test the engine ECU supply",
+  "guide": "https://ocsaly.com/vw-fault-code-01314/"
+ },
+ {
+  "code": "01316",
+  "applies_to": "VW Group",
+  "meaning": "ABS control module: no communication",
+  "check_first": "Check the fuses, earth and plug of J104",
+  "guide": "https://ocsaly.com/vw-fault-code-01316/"
+ },
+ {
+  "code": "C0035",
+  "applies_to": "Generic",
+  "meaning": "Left front wheel speed sensor circuit",
+  "check_first": "Inspect the sensor lead and plug near the wheel",
+  "guide": "https://ocsaly.com/c0035-code/"
+ },
+ {
+  "code": "C0040",
+  "applies_to": "Generic",
+  "meaning": "Right front wheel speed sensor circuit",
+  "check_first": "Record the signal on a road test and flex the harness",
+  "guide": "https://ocsaly.com/c0040-code/"
+ },
+ {
+  "code": "P0010",
+  "applies_to": "Generic",
+  "meaning": "Intake camshaft actuator circuit, bank 1",
+  "check_first": "Measure the resistance of the oil control valve",
+  "guide": "https://ocsaly.com/p0010-code/"
+ },
+ {
+  "code": "P0012",
+  "applies_to": "Toyota",
+  "meaning": "Camshaft position A timing over-retarded, bank 1",
+  "check_first": "Check oil level and grade before any part",
+  "guide": "https://ocsaly.com/toyota-p0012/"
+ },
+ {
+  "code": "P0014",
+  "applies_to": "Toyota",
+  "meaning": "Camshaft position B timing over-advanced, bank 1",
+  "check_first": "Check the oil, then the exhaust oil control valve",
+  "guide": "https://ocsaly.com/toyota-p0014/"
+ },
+ {
+  "code": "P0016",
+  "applies_to": "Mercedes-Benz",
+  "meaning": "Crankshaft and camshaft position correlation, bank 1 sensor A",
+  "check_first": "Compare cam and crank position in live data",
+  "guide": "https://ocsaly.com/p0016-mercedes-crankshaft-camshaft-correlation/"
+ },
+ {
+  "code": "P0101",
+  "applies_to": "Mercedes-Benz",
+  "meaning": "Mass air flow sensor range/performance",
+  "check_first": "Look for air leaks after the sensor before replacing it",
+  "guide": "https://ocsaly.com/p0101-mercedes-maf/"
+ },
+ {
+  "code": "P0113",
+  "applies_to": "Generic",
+  "meaning": "Intake air temperature sensor 1 circuit high",
+  "check_first": "Read the sensor: -40 °C means an open circuit",
+  "guide": "https://ocsaly.com/p0113-code/"
+ },
+ {
+  "code": "P0171",
+  "applies_to": "Generic",
+  "meaning": "System too lean, bank 1",
+  "check_first": "Compare fuel trims at idle and at 2,500 rpm",
+  "guide": "https://ocsaly.com/p0171-code/"
+ },
+ {
+  "code": "P0229",
+  "applies_to": "Generic",
+  "meaning": "Throttle/pedal position sensor C circuit high",
+  "check_first": "Watch all pedal and throttle signals together in live data",
+  "guide": "https://ocsaly.com/p0229-code/"
+ },
+ {
+  "code": "P0299",
+  "applies_to": "VW Group",
+  "meaning": "Turbocharger underboost",
+  "check_first": "Log requested and actual boost",
+  "guide": "https://ocsaly.com/p0299-vw-audi-tdi/"
+ },
+ {
+  "code": "P0300",
+  "applies_to": "Generic",
+  "meaning": "Random/multiple cylinder misfire",
+  "check_first": "Look for what all cylinders share: air leak, fuel pressure, ignition supply",
+  "guide": "https://ocsaly.com/p0300-code/"
+ },
+ {
+  "code": "P0335",
+  "applies_to": "Toyota",
+  "meaning": "Crankshaft position sensor A circuit",
+  "check_first": "Watch the rpm reading while cranking",
+  "guide": "https://ocsaly.com/toyota-p0335/"
+ },
+ {
+  "code": "P0336",
+  "applies_to": "Generic",
+  "meaning": "Crankshaft position sensor A circuit range/performance",
+  "check_first": "Check the sensor gap and the tone ring with a scope",
+  "guide": "https://ocsaly.com/p0336-code/"
+ },
+ {
+  "code": "P0340",
+  "applies_to": "Generic",
+  "meaning": "Camshaft position sensor A circuit",
+  "check_first": "Test the sensor supply, ground and signal at the plug",
+  "guide": "https://ocsaly.com/p0340-camshaft-position-sensor-circuit/"
+ },
+ {
+  "code": "P0420",
+  "applies_to": "Generic",
+  "meaning": "Catalyst system efficiency below threshold, bank 1",
+  "check_first": "Rule out exhaust leaks and a bad rear oxygen sensor first",
+  "guide": "https://ocsaly.com/p0420-code/"
+ },
+ {
+  "code": "P0505",
+  "applies_to": "Generic",
+  "meaning": "Idle air control system",
+  "check_first": "Clean the throttle and run the idle relearn",
+  "guide": "https://ocsaly.com/p0505-code/"
+ },
+ {
+  "code": "P0562",
+  "applies_to": "Generic",
+  "meaning": "System voltage low",
+  "check_first": "Measure battery voltage with the engine off and running",
+  "guide": "https://ocsaly.com/p0562-system-voltage-low/"
+ },
+ {
+  "code": "P2002",
+  "applies_to": "VW Group",
+  "meaning": "Particulate filter efficiency below threshold, bank 1",
+  "check_first": "Check the differential pressure sensor and its two hoses",
+  "guide": "https://ocsaly.com/p2002-audi-vw/"
+ },
+ {
+  "code": "P2015",
+  "applies_to": "VW Group",
+  "meaning": "Intake manifold flap position sensor range/performance",
+  "check_first": "Compare the requested and actual flap position",
+  "guide": "https://ocsaly.com/vw-p2015-intake-manifold-runner/"
+ },
+ {
+  "code": "P2099",
+  "applies_to": "Generic",
+  "meaning": "Post catalyst fuel trim too rich, bank 2",
+  "check_first": "Check the rear oxygen sensor on bank 2",
+  "guide": "https://ocsaly.com/p2099-code/"
+ },
+ {
+  "code": "P2187",
+  "applies_to": "VW Group",
+  "meaning": "System too lean at idle, bank 1",
+  "check_first": "Look for an air leak that matters only at idle, such as the PCV valve",
+  "guide": "https://ocsaly.com/vw-p2187-p2188-lean-rich-idle/"
+ },
+ {
+  "code": "P2188",
+  "applies_to": "VW Group",
+  "meaning": "System too rich at idle, bank 1",
+  "check_first": "Check the N80 purge valve and the injectors",
+  "guide": "https://ocsaly.com/vw-p2187-p2188-lean-rich-idle/"
+ },
+ {
+  "code": "P229F",
+  "applies_to": "Mercedes-Benz",
+  "meaning": "NOx sensor circuit range/performance, bank 1 sensor 2",
+  "check_first": "Compare both NOx sensors in live data",
+  "guide": "https://ocsaly.com/p229f-mercedes-nox-sensor/"
+ },
+ {
+  "code": "P2563",
+  "applies_to": "VW Group",
+  "meaning": "Turbo vane position sensor G581 implausible",
+  "check_first": "Move the vanes with a hand vacuum pump and watch G581",
+  "guide": "https://ocsaly.com/vw-p2563-turbo-position-sensor/"
+ },
+ {
+  "code": "P00AF00",
+  "applies_to": "VW Group",
+  "meaning": "Turbocharger actuator stuck",
+  "check_first": "Check that the vanes move freely through their full travel",
+  "guide": "https://ocsaly.com/vw-p00af00-turbo-actuator/"
+ },
+ {
+  "code": "00532",
+  "applies_to": "VW Group",
+  "meaning": "Supply voltage B+",
+  "check_first": "Read whether it says too low or too high, then test charging",
+  "guide": "https://ocsaly.com/vw-fault-code-00532/"
+ },
+ {
+  "code": "01217",
+  "applies_to": "VW Group",
+  "meaning": "Driver side airbag igniter N199",
+  "check_first": "Check the seat plug, with the airbag safety procedure followed",
+  "guide": "https://ocsaly.com/vw-airbag-fault-codes-01217-01218/"
+ },
+ {
+  "code": "01218",
+  "applies_to": "VW Group",
+  "meaning": "Passenger side airbag igniter N200",
+  "check_first": "Check the seat plug, with the airbag safety procedure followed",
+  "guide": "https://ocsaly.com/vw-airbag-fault-codes-01217-01218/"
+ }
+]

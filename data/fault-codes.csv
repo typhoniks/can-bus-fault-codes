@@ -1,0 +1,57 @@
+code,applies_to,meaning,check_first,guide
+U0001,Generic,High speed CAN communication bus,Measure CAN high to CAN low with the battery disconnected: about 60 ohms is healthy,https://ocsaly.com/u0001-code/
+U0073,Generic,Control module communication bus A off,"Check both CAN wires for a short to each other, to ground and to 12 V",https://ocsaly.com/u0073-control-module-communication-bus-off/
+U0100,Generic,Lost communication with ECM/PCM A,"Try to talk to the engine computer with a scan tool, then test its power, ground and relay",https://ocsaly.com/u0100-code/
+U0101,Generic,Lost communication with TCM,Test the power and ground of the transmission module under load,https://ocsaly.com/u0101-lost-communication-with-tcm/
+U0103,Generic,Lost communication with gear shift control module,"Check the selector module fuse and plug, then the bus at that plug",https://ocsaly.com/u0103-code/
+U0104,Generic,Lost communication with cruise control module,Inspect the front radar plug and wiring behind the bumper,https://ocsaly.com/u0104-code/
+U0121,Generic,Lost communication with ABS control module,"Check the ABS fuses and ground, then its plug for water",https://ocsaly.com/u0121-code/
+U0126,Generic,Lost communication with steering angle sensor module,"Test power, ground and CAN at the steering column",https://ocsaly.com/u0126-code/
+U0131,Generic,Lost communication with power steering control module,Do a voltage drop test on the steering supply while turning the wheel,https://ocsaly.com/u0131-code/
+U0140,Generic,Lost communication with body control module,"Find which bus the BCM sits on, then test its fuses and grounds",https://ocsaly.com/u0140-code/
+U0151,Generic,Lost communication with restraints control module,"Follow the airbag safety procedure first, then test fuse, ground and plug",https://ocsaly.com/u0151-code/
+U0155,Generic,Lost communication with instrument panel cluster,See if the cluster is dead or only missing from the bus,https://ocsaly.com/u0155-code/
+U0164,Generic,Lost communication with HVAC control module,"Test power, ground and bus at the climate control plug",https://ocsaly.com/u0164-code/
+U0401,Generic,Invalid data received from ECM/PCM A,Read the engine computer first: the real fault is usually stored there,https://ocsaly.com/u0401-code/
+U0415,Generic,Invalid data received from ABS control module,Compare the four wheel speeds in live data while driving straight,https://ocsaly.com/u0415-code/
+U101100,VW Group,Supply voltage: voltage too low,Test the battery and charging system before any single module,https://ocsaly.com/u101100-vw-audi-supply-voltage-too-low/
+U101400,VW Group,Control module incorrectly coded,"Compare the coding with the equipment fitted, above all after a part swap",https://ocsaly.com/u101400-control-module-incorrectly-coded/
+U111100,VW Group,Function restricted due to missing message,Scan every module and find the one that does not answer,https://ocsaly.com/u111100-audi-vw-fault-code/
+U111200,VW Group,Function restricted due to implausible message,Find the module that sends the data and read its own faults,https://ocsaly.com/u111200-audi-vw-fault-code/
+U111300,VW Group,Function restriction due to faults in other modules,"Repair the faults in the other modules first, then clear and rescan",https://ocsaly.com/u111300-audi-vw-fault-code/
+U112100,VW Group,Data bus missing message,Work out which message is missing and which module should send it,https://ocsaly.com/u112100-data-bus-missing-message/
+U112200,VW Group,Data bus implausible message,"Check the sending module, not the one that stored the code",https://ocsaly.com/u112200-audi-vw-fault-code/
+U112300,VW Group,Data bus received error value,Read the faults of the module that sent the error value,https://ocsaly.com/u112300-vw-audi-fault-code/
+00778,VW Group,Steering angle sensor G85,Check the zero point and run the basic setting before replacing G85,https://ocsaly.com/vw-fault-code-00778/
+01299,VW Group,Diagnostic interface for data bus J533: check fault memory,Open address 19 and read the gateway faults,https://ocsaly.com/vw-fault-code-01299/
+01314,VW Group,Engine control module: no communication,"See if the fault is present or intermittent, then test the engine ECU supply",https://ocsaly.com/vw-fault-code-01314/
+01316,VW Group,ABS control module: no communication,"Check the fuses, earth and plug of J104",https://ocsaly.com/vw-fault-code-01316/
+C0035,Generic,Left front wheel speed sensor circuit,Inspect the sensor lead and plug near the wheel,https://ocsaly.com/c0035-code/
+C0040,Generic,Right front wheel speed sensor circuit,Record the signal on a road test and flex the harness,https://ocsaly.com/c0040-code/
+P0010,Generic,"Intake camshaft actuator circuit, bank 1",Measure the resistance of the oil control valve,https://ocsaly.com/p0010-code/
+P0012,Toyota,"Camshaft position A timing over-retarded, bank 1",Check oil level and grade before any part,https://ocsaly.com/toyota-p0012/
+P0014,Toyota,"Camshaft position B timing over-advanced, bank 1","Check the oil, then the exhaust oil control valve",https://ocsaly.com/toyota-p0014/
+P0016,Mercedes-Benz,"Crankshaft and camshaft position correlation, bank 1 sensor A",Compare cam and crank position in live data,https://ocsaly.com/p0016-mercedes-crankshaft-camshaft-correlation/
+P0101,Mercedes-Benz,Mass air flow sensor range/performance,Look for air leaks after the sensor before replacing it,https://ocsaly.com/p0101-mercedes-maf/
+P0113,Generic,Intake air temperature sensor 1 circuit high,Read the sensor: -40 °C means an open circuit,https://ocsaly.com/p0113-code/
+P0171,Generic,"System too lean, bank 1","Compare fuel trims at idle and at 2,500 rpm",https://ocsaly.com/p0171-code/
+P0229,Generic,Throttle/pedal position sensor C circuit high,Watch all pedal and throttle signals together in live data,https://ocsaly.com/p0229-code/
+P0299,VW Group,Turbocharger underboost,Log requested and actual boost,https://ocsaly.com/p0299-vw-audi-tdi/
+P0300,Generic,Random/multiple cylinder misfire,"Look for what all cylinders share: air leak, fuel pressure, ignition supply",https://ocsaly.com/p0300-code/
+P0335,Toyota,Crankshaft position sensor A circuit,Watch the rpm reading while cranking,https://ocsaly.com/toyota-p0335/
+P0336,Generic,Crankshaft position sensor A circuit range/performance,Check the sensor gap and the tone ring with a scope,https://ocsaly.com/p0336-code/
+P0340,Generic,Camshaft position sensor A circuit,"Test the sensor supply, ground and signal at the plug",https://ocsaly.com/p0340-camshaft-position-sensor-circuit/
+P0420,Generic,"Catalyst system efficiency below threshold, bank 1",Rule out exhaust leaks and a bad rear oxygen sensor first,https://ocsaly.com/p0420-code/
+P0505,Generic,Idle air control system,Clean the throttle and run the idle relearn,https://ocsaly.com/p0505-code/
+P0562,Generic,System voltage low,Measure battery voltage with the engine off and running,https://ocsaly.com/p0562-system-voltage-low/
+P2002,VW Group,"Particulate filter efficiency below threshold, bank 1",Check the differential pressure sensor and its two hoses,https://ocsaly.com/p2002-audi-vw/
+P2015,VW Group,Intake manifold flap position sensor range/performance,Compare the requested and actual flap position,https://ocsaly.com/vw-p2015-intake-manifold-runner/
+P2099,Generic,"Post catalyst fuel trim too rich, bank 2",Check the rear oxygen sensor on bank 2,https://ocsaly.com/p2099-code/
+P2187,VW Group,"System too lean at idle, bank 1","Look for an air leak that matters only at idle, such as the PCV valve",https://ocsaly.com/vw-p2187-p2188-lean-rich-idle/
+P2188,VW Group,"System too rich at idle, bank 1",Check the N80 purge valve and the injectors,https://ocsaly.com/vw-p2187-p2188-lean-rich-idle/
+P229F,Mercedes-Benz,"NOx sensor circuit range/performance, bank 1 sensor 2",Compare both NOx sensors in live data,https://ocsaly.com/p229f-mercedes-nox-sensor/
+P2563,VW Group,Turbo vane position sensor G581 implausible,Move the vanes with a hand vacuum pump and watch G581,https://ocsaly.com/vw-p2563-turbo-position-sensor/
+P00AF00,VW Group,Turbocharger actuator stuck,Check that the vanes move freely through their full travel,https://ocsaly.com/vw-p00af00-turbo-actuator/
+00532,VW Group,Supply voltage B+,"Read whether it says too low or too high, then test charging",https://ocsaly.com/vw-fault-code-00532/
+01217,VW Group,Driver side airbag igniter N199,"Check the seat plug, with the airbag safety procedure followed",https://ocsaly.com/vw-airbag-fault-codes-01217-01218/
+01218,VW Group,Passenger side airbag igniter N200,"Check the seat plug, with the airbag safety procedure followed",https://ocsaly.com/vw-airbag-fault-codes-01217-01218/
